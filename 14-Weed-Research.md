@@ -1,7 +1,4 @@
-14. Weed Research
-=================
-
- **Description:**
+**Description:**
 
 -   Weed pictures will not be stored in this database and the `weed_research` table was designed as a place holder which can used to facilitate linkage between weed pictures and other data collected at PSA on-farm sites. This table is presently empty. There are no validation columns in this table. Data in the `weed_research` table could be imported automatically with a script that automatically parse through the directories containing weed research pictures.
 
