@@ -42,4 +42,4 @@
 | quadrat   |   integer   | *NA* | Quadrat in treatment.                  |
 | time      |   integer   | *NA* | Numeric/relative data collection time. |
 | date      |     date    | *NA* | Picture data collection date.          |
-| filename  | charvar(30) | *NA* | Picture filename.                      |
+| filename  | varchar(30) | *NA* | Picture filename.                      |
